@@ -1,0 +1,113 @@
+# TENANCY AGREEMENT ANALYSIS
+
+## 1. NOTICE PERIOD IN THE LEASE
+
+- Lease article: Article 6.1 – Notice given by the tenant.
+- Required notice period: Three (3) months.
+- The tenant may terminate the agreement at any time.
+- Notice must be given by recorded delivery with acknowledgement of receipt, bailiff's notice, or hand delivery against a signed receipt.
+
+Article L-212 of the Housing Code establishes the same three-month notice period as the general rule, subject to the exceptions provided in Article L-213.
+
+Therefore, Article 6.1 is consistent with the general legal rule but does not mention the exceptions allowing a reduced notice period.
+
+## 2. REDUCED NOTICE PERIOD
+
+- Possible: YES – One (1) month.
+
+**Reason 1: High-demand rental area**
+
+Article L-213, paragraph 1°, reduces the notice period to one month when the rented home is located in a high-demand rental area listed in the appendix to the Housing Code.
+
+The apartment is located at 27 Towel Avenue, Light City, Ursa Minor Beta.
+
+Light City is explicitly included in the appendix as a high-demand rental area.
+
+Therefore, the tenant qualifies for the reduced one-month notice period based on the location of the rented property.
+
+**Reason 2: Relocation by the employer**
+
+Article L-213, paragraph 2°, also allows a reduced notice period when the tenant is relocated by their employer.
+
+However, there is an important distinction: the company's headquarters moving does not automatically establish that the employee has been relocated by their employer.
+
+If the employer officially relocates the employee, this provision may apply. However, if the employee independently decides to follow the company to its new headquarters, this does not automatically qualify as an employer-directed relocation.
+
+The provided documents do not establish that the employee has been officially relocated by the employer.
+
+Nevertheless, the tenant does not need to rely on this provision because the high-demand-area exception under Article L-213, paragraph 1°, already applies.
+
+**Requirements for reduced notice:**
+
+According to Article L-213, the tenant must:
+1. State the reason for requesting the reduced notice period in the termination letter.
+2. Provide supporting evidence when sending the letter.
+
+A copy of the tenancy agreement showing the property's address in Light City can be provided as supporting evidence.
+
+## 3. EARLIEST DEPARTURE
+
+- Letter sent: 9 December 2026.
+- Assumed hand-delivery date: 9 December 2026, against a signed receipt.
+- Estimated postal receipt date: Not specified and cannot be determined from the provided information.
+- Earliest possible departure if received on 9 December 2026: 9 January 2027.
+- If received on 13 December 2026: The notice period ends on 13 January 2027.
+- Compatible with the company move on 13 January 2027: YES, provided the landlord receives the notice no later than 13 December 2026.
+
+**Explanation:**
+
+According to Article L-214 of the Housing Code, the notice period starts on the date the landlord RECEIVES the termination letter, not the date on which the tenant sends it.
+
+Therefore:
+
+- If the letter is hand-delivered and received on 9 December 2026, the one-month notice period ends on 9 January 2027.
+- If the landlord receives the letter on 13 December 2026, the one-month notice period ends on 13 January 2027.
+
+The postal delivery date cannot be assumed. If the letter is sent by recorded delivery, the actual receipt date must be established through the acknowledgement of receipt.
+
+To ensure compatibility with the company move on 13 January 2027, the landlord must receive the letter no later than 13 December 2026.
+
+**Rent obligations – Article L-215:**
+
+The tenant only owes rent and charges for the duration of the applicable notice period, unless the property is occupied before the end of the notice period by a new tenant, with the landlord's agreement.
+
+Therefore, the tenant should not automatically be required to pay three months of rent when legally entitled to the reduced one-month notice period.
+
+## 4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|---|---|---|
+| Article 4.1 | Requires rent to be paid exclusively by direct debit from the tenant's bank account. | Article L-220(a): A clause requiring the tenant to pay rent by direct debit is forbidden. |
+| Article 4.2 | Imposes a penalty equal to 10% of the rent for every week of delay in payment. | Article L-220(b): Clauses providing for penalties or fines for late payment of rent or charges are forbidden. |
+| Article 7.3 | Requires the tenant to insure the home exclusively with VOGON INSURANCE, the insurer chosen by the landlord. | Article L-220(d): A clause requiring the tenant to take out insurance with an insurer chosen by the landlord is forbidden. |
+| Article 7.5 | Completely prohibits the tenant from keeping any pet whatsoever. | Article L-220(c): A general prohibition on keeping pets is forbidden, except for species classified as dangerous. |
+
+**Explanation of the forbidden clauses:**
+
+According to Article L-220:
+
+- Article 4.1 is forbidden because the landlord cannot require the tenant to pay rent exclusively by direct debit.
+- Article 4.2 is forbidden because the landlord cannot impose penalties or fines for late payment.
+- Article 7.3 is forbidden because the landlord cannot force the tenant to use an insurance company chosen by the landlord.
+- Article 7.5 is forbidden because it prohibits all pets without making the exception permitted by law. Article L-220(c) only allows an exception for species classified as dangerous, such as the Ravenous Bugblatter Beast of Traal. Therefore, the lease's blanket prohibition is broader than what the Housing Code permits.
+
+Under Article L-220, these clauses are deemed unwritten and have no legal effect. The remaining provisions of the tenancy agreement continue to apply.
+
+**Additional observations:**
+
+- Article 6.1: The three-month notice period is valid as the general rule, but the tenant retains the right to a reduced notice period under Article L-213.
+- Article 6.2: Provides six months' notice for the landlord. The supplied Housing Code extract does not contain a corresponding provision governing the landlord's notice period, so its legality cannot be established from the provided documents alone.
+- Article 7: The minor-repair and alteration obligations do not show a proven conflict with the supplied Housing Code provisions.
+- Inventory of fixtures: The agreement does not contain a clause requiring the tenant to pay for drawing up the inventory of fixtures.
+
+## CONCLUSION
+
+The tenant is entitled to a reduced one-month notice period because the rented apartment is located in Light City, which is explicitly listed as a high-demand rental area in the appendix to the Housing Code.
+
+The tenant should send a termination letter citing Article L-213, paragraph 1°, and provide a copy of the tenancy agreement as supporting evidence.
+
+Under Article L-214, the notice period starts when the landlord receives the letter.
+
+If the landlord receives the letter on 9 December 2026, the notice period ends on 9 January 2027. If received on 13 December 2026, it ends on 13 January 2027.
+
+Therefore, the reduced notice period is compatible with the planned company relocation on 13 January 2027, provided the landlord receives the termination letter no later than 13 December 2026.

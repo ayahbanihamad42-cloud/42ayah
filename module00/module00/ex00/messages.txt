@@ -1,0 +1,61 @@
+MESSAGE 1
+- Tool used:CHAT GPT
+
+- Original prompt:write me an email for my boss
+
+- Result:Sure! What is the email about? For example, do you want to request something, explain a situation,             apologize, follow up, or ask for a meeting?
+You can give me just the purpose, and I'll write a professional email for your boss with an appropriate subject and tone.
+
+- Improved prompt:
+I work as a project manager at Lumio, a company with 40 employees that specializes in manufacturing lamps and lighting fixtures. I live in a rented apartment in Light City with my partner and our two children, aged 6 and 9،The company is relocating its headquarters to Magrathea in five weeks, and I have decided to move with the company.I would like to write a professional and polite email to my manager, Marek, asking for more details about the relocation. I would like to know the exact moving date and time, what employees need to prepare, what expenses or arrangements the company will cover, and whether any support is available for employees and their families Please include a clear subject line and keep the email concise and professional.
+
+- Result:
+Dear Marek,
+
+I hope you are doing well.
+
+I am writing to express my interest in relocating with Lumio to Magrathea. I would appreciate it if you could provide some additional information about the relocation process.
+
+In particular, I would like to know the exact moving date and time, what employees are expected to prepare in advance, and which relocation expenses or arrangements will be covered by the company.
+
+Additionally, could you please let me know whether any support or assistance will be available for employees and their families during the move?
+
+Thank you for your time and assistance. I look forward to hearing from you.
+
+Best regards,\
+[Your Name]\
+Project Manager\
+Lumio
+
+- What made the difference:Providing background information, a clear purpose, specific questions, and the desired tone helped the AI generate a more relevant and professional email.
+
+MESSAGE 2
+- Tool used:CHAT GPT
+
+- Original prompt:dinner idea in 3-4 sentence.
+Suggested dinner menu:I suggest making grilled chicken with roasted vegetables and rice for dinner. Season the chicken with garlic, lemon, olive oil, and your favorite spices. Serve it with a fresh salad and some yogurt on the side. It's a delicious, healthy, and easy meal for the whole family!
+
+- Improved prompt: No, I mean that my friend Sam will take care of that in three days. As I mentioned in my follow-up message, there will be four people in total. Please be aware that my friend has a nut allergy. Could you select the main courses and desserts for five people, keeping this in mind?
+
+- Result:I recommend preparing roasted chicken with rice and grilled vegetables as the main course, with a fresh green salad on the side. For dessert, chocolate brownies and vanilla ice cream would be great choices. Since Sam has a nut allergy, make sure all ingredients are nut-free and check food labels for possible cross-contamination. These dishes should be suitable for five people and make a delicious dinner for everyone!
+
+-What made the difference:Providing details about the number of guests, the timing, and Sam's nut allergy helped the AI suggest a suitable meal for everyone.
+
+MESSAGE 3
+- Tool used:CHAT GPT
+
+- Original prompt:explain pensions
+
+- Result:A **pension** is money that a person receives regularly after they retire from working.
+During their working years, employees or employers (or both) contribute money to a pension fund. This money is saved and invested to provide financial support when the employee gets older and stops working.
+**Example:** If someone works for 30 years, they may contribute part of their salary to a pension plan every month. When they retire, they receive regular payments to help cover their living expenses.
+**Types of pensions:**
+1. **State pension:** Provided by the government.
+2. **Workplace pension:** Provided through an employer.
+3. **Private pension:** An individual saves money independently for retirement.
+**In simple words:** A pension is income you receive after retirement to help you live comfortably when you are no longer working.
+
+- Improved prompt:no i mean  ,My children’s grandmother has retired, and my 9-year-old child is asking why she no longer works. I would like to explain it to him in a simple, meaningful way that he can easily understand. Could you provide a short, expressive passage for this purpose?
+- Result:Grandma has worked for many years, and now she has reached an age when she can stop working and enjoy her life. This is called retirement. She no longer needs to go to work every day because she has earned the chance to rest, spend time with her family, and enjoy her hobbies. Even though she doesn't work anymore, she can still learn new things, have fun, and do all the things she loves! 
+
+- What made the difference:Specifying the child's age, the family situation, and the need for a simple explanation helped the AI provide a clear and age-appropriate answer.
